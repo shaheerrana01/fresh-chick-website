@@ -2,3 +2,6 @@
 
 @media(min-width:901px){header{gap:24px}.nav{gap:22px}.nav a,.phone{white-space:nowrap}}
 
+
+.footer-bottom .developer-credit{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.footer-bottom .developer-credit:hover{color:#fff}
