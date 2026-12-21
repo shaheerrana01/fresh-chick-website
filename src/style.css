@@ -4,3 +4,5 @@
 
 
 
+
+.footer-bottom{position:relative;display:flex;justify-content:space-between;align-items:center}.footer-bottom .developer-credit-wrap{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;color:#aebdb2;letter-spacing:1px}.footer-bottom .developer-credit{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:4px;transition:color .2s}.footer-bottom .developer-credit:hover{color:#fff}@media(max-width:640px){.footer-bottom{flex-direction:column;gap:9px}.footer-bottom .developer-credit-wrap{position:static;transform:none;order:-1;text-align:center}}
